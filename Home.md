@@ -10,5 +10,5 @@ The current Maintainers Group for the Nota-Set Project consists of:
 
 This list must be kept in sync.
 
-See [the project Governance](GOVERNANCE.md) for how maintainers are selected and replaced.
+See [the project Governance](Governance ("The Constitution")) for how maintainers are selected and replaced.
 
