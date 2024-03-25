@@ -10,5 +10,5 @@ The current Maintainers Group for the Nota-Set Project consists of:
 
 This list must be kept in sync.
 
-See [the project Governance](Governance ("The Constitution")) for how maintainers are selected and replaced.
+See [the project Governance](https://github.com/HyperionU/Nota-Set/wiki/Governance-(%22The-Constitution%22)) for how maintainers are selected and replaced.
 
